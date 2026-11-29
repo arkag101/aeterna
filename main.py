@@ -1,7 +1,7 @@
 import streamlit as st
 from google import genai
 
-st.title("Aterna Metabolic Coach")
+st.title("Aeterna Metabolic Coach")
 
 user_input = st.text_area("Enter your meal log")
 
