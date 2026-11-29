@@ -8,7 +8,7 @@ user_input = st.text_area("Enter your meal log")
 if st.button("Analyze"):
     client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"].strip())
     response = client.models.generate_content(
-        model="gemini-3.8-flash",
+        model="gemini-1.5-flash",
         contents=user_input,
     )
     st.write(response.text)
